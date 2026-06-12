@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Warna saat item menu terpilih (aktif) -->
+    <item android:color="@color/blue_primary" android:state_checked="true" />
+    <!-- Warna saat item menu tidak terpilih (tidak aktif) -->
+    <item android:color="@color/gray_secondary" />
+</selector>

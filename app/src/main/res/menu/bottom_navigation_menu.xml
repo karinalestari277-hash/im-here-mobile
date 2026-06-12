@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_data_kamu"
+        android:icon="@drawable/ic_your_data"
+        android:title="Data Kamu" />
+
+    <item
+        android:id="@+id/nav_absen"
+        android:icon="@drawable/ic_absen"
+        android:title="Absen" />
+</menu>
